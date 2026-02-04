@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>時計の読み方 - 練習アプリ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>⏰ 時計の読み方練習</h1>
+            <div class="level-selector">
+                <button class="level-btn active" data-level="1">レベル1</button>
+                <button class="level-btn" data-level="2">レベル2</button>
+                <button class="level-btn" data-level="3">レベル3</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="clock-container">
+                <canvas id="clockCanvas" width="400" height="400"></canvas>
+            </div>
+
+            <div class="answer-display" id="answerDisplay"></div>
+
+            <div class="controls">
+                <button class="btn-primary" id="actionBtn">答えを見る</button>
+                <div class="stats">
+                    <span class="stat-label">問題数:</span>
+                    <span class="stat-value" id="questionCount">0</span>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
